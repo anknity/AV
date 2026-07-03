@@ -1,0 +1,6 @@
+{
+  "name": "AV Ride Booking",
+  "description": "AV - Arrive on Schedule. A modern multi-service ride booking platform for bikes, autos, cabs, rentals, and deliveries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
